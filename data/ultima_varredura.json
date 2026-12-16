@@ -1,12 +1,12 @@
 {
-  "data_execucao": "2026-12-16T09:26:36+00:00",
+  "data_execucao": "2026-12-16T20:04:14+00:00",
   "status": "concluida",
   "resumo": {
-    "total_coletados": 28,
-    "novos": 0,
-    "relevantes": 0,
-    "aprovadas": 0,
-    "alertas_enviados": 0,
-    "ignoradas": 0
+    "total_coletados": 36,
+    "novos": 16,
+    "relevantes": 6,
+    "aprovadas": 4,
+    "alertas_enviados": 4,
+    "ignoradas": 2
   }
 }
