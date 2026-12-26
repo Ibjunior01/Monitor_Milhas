@@ -1,9 +1,9 @@
 {
-  "data_execucao": "2026-12-25T17:25:40+00:00",
+  "data_execucao": "2026-12-26T00:55:38+00:00",
   "status": "concluida",
   "resumo": {
-    "total_coletados": 20,
-    "novos": 4,
+    "total_coletados": 19,
+    "novos": 0,
     "relevantes": 0,
     "aprovadas": 0,
     "alertas_enviados": 0,
